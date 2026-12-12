@@ -1,0 +1,700 @@
+.agent-dashboard {
+  display: flex;
+  min-height: 100vh;
+  background: #f5f6fa;
+  color: #252b42;
+}
+
+/* Sidebar */
+.agent-sidebar {
+  width: 250px;
+  background: #202c45;
+  color: white;
+  padding: 25px 15px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.agent-logo {
+  font-size: 23px;
+  margin: 5px 10px 40px;
+}
+
+.agent-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.agent-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  width: 100%;
+  padding: 14px;
+  border: none;
+  background: transparent;
+  color: #d7deeb;
+  border-radius: 7px;
+  text-align: left;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.agent-menu-item:hover,
+.agent-menu-item.active {
+  background: #ff7b36;
+  color: white;
+}
+
+/* Logout Button */
+.agent-logout {
+  display: block;
+  width: 100%;
+  margin-top: auto;
+  padding: 14px;
+  border: none;
+  border-radius: 7px;
+  background: #34415c;
+  color: white;
+  text-align: left;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.agent-logout:hover {
+  background: #ff7b36;
+  color: white;
+}
+
+/* Main Content */
+.agent-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.agent-topbar {
+  background: white;
+  padding: 22px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.agent-topbar h2 {
+  margin: 0 0 6px;
+}
+
+.agent-topbar p {
+  margin: 0;
+  color: #888;
+  font-size: 13px;
+}
+
+.agent-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.agent-avatar {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #ff7b36;
+  color: white;
+}
+
+/* Dashboard Content */
+.agent-content {
+  padding: 30px;
+}
+
+.agent-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.agent-stat-card {
+  background: white;
+  padding: 22px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.agent-stat-card span {
+  font-size: 27px;
+}
+
+.agent-stat-card h3 {
+  font-size: 26px;
+  margin: 14px 0 5px;
+}
+
+.agent-stat-card p {
+  color: #888;
+  margin: 0;
+  font-size: 14px;
+}
+
+/* Banner */
+.agent-banner {
+  margin: 28px 0;
+  padding: 30px;
+  border-radius: 12px;
+  background: linear-gradient(120deg, #263f70, #537eb4);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.agent-banner h2 {
+  margin-top: 0;
+}
+
+.agent-banner p {
+  margin-bottom: 0;
+}
+
+.agent-banner span {
+  font-size: 55px;
+}
+
+/* Bookings */
+.agent-booking-section {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+.agent-booking-section h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.agent-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.agent-table {
+  width: 100%;
+  min-width: 650px;
+  border-collapse: collapse;
+}
+
+.agent-table th,
+.agent-table td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+.agent-table th {
+  background: #f7f8fa;
+}
+
+.booking-status {
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.booking-status.confirmed {
+  background: #e4f7eb;
+  color: #24844b;
+}
+
+.booking-status.pending {
+  background: #fff3d9;
+  color: #a36a00;
+}
+
+/* View Travel Requests Button */
+.agent-booking-section .agent-view-requests {
+  display: inline-block;
+  background: #2563eb !important;
+  color: #ffffff !important;
+  border: none;
+  padding: 11px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.agent-booking-section .agent-view-requests:hover {
+  background: #1d4ed8 !important;
+  color: #ffffff !important;
+}
+
+/* Other Pages */
+.agent-coming-soon {
+  margin: 30px;
+  padding: 60px 20px;
+  text-align: center;
+  background: white;
+  border-radius: 10px;
+}
+
+.agent-coming-soon span {
+  font-size: 45px;
+}
+
+.agent-coming-soon p {
+  color: #888;
+}
+
+/* Responsive */
+@media (max-width: 1000px) {
+  .agent-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .agent-sidebar {
+    width: 180px;
+  }
+
+  .agent-topbar {
+    padding: 18px;
+  }
+
+  .agent-content {
+    padding: 15px;
+  }
+
+  .agent-user span {
+    display: none;
+  }
+
+  .agent-stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =================================
+   ALL AGENTS PAGE
+================================= */
+
+.all-agents-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.all-agents-heading h2 {
+  margin: 0 0 7px;
+  color: #252b42;
+}
+
+.all-agents-heading p {
+  margin: 0;
+  color: #888;
+  font-size: 14px;
+}
+
+.all-agents-count {
+  background: #eaf1ff;
+  color: #2563eb;
+  padding: 12px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* Agent Cards */
+
+.all-agents-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.all-agent-card {
+  background: white;
+  padding: 25px 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+  border: 1px solid #eee;
+  transition: all 0.3s ease;
+}
+
+.all-agent-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 7px 20px rgba(0, 0, 0, 0.09);
+}
+
+/* Agent Avatar */
+
+.all-agent-avatar {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  background: #fff0e7;
+  color: #ff7b36;
+  display: grid;
+  place-items: center;
+  font-size: 27px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.all-agent-card .all-agent-avatar {
+  margin: 0 auto 15px;
+}
+
+.all-agent-card h3 {
+  margin: 0 0 7px;
+  font-size: 18px;
+  color: #252b42;
+}
+
+.all-agent-email {
+  color: #888;
+  font-size: 13px;
+  margin: 0 0 20px;
+  word-break: break-word;
+}
+
+/* Assigned Booking Count */
+
+.all-agent-booking-count {
+  background: #f5f7fb;
+  padding: 15px;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.all-agent-booking-count span {
+  font-size: 19px;
+}
+
+.all-agent-booking-count strong {
+  font-size: 23px;
+  color: #2563eb;
+}
+
+.all-agent-booking-count small {
+  color: #777;
+  font-size: 12px;
+}
+
+/* View Bookings Button */
+
+.all-agent-view-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.all-agent-view-btn:hover {
+  background: #1d4ed8;
+}
+
+/* Back Button */
+
+.agent-back-btn {
+  padding: 11px 18px;
+  margin-bottom: 22px;
+  border: none;
+  border-radius: 7px;
+  background: #202c45;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.agent-back-btn:hover {
+  background: #ff7b36;
+}
+
+/* Selected Agent Header */
+
+.selected-agent-header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: white;
+  padding: 22px;
+  border-radius: 10px;
+  margin-bottom: 22px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.selected-agent-header h2 {
+  margin: 0 0 6px;
+  color: #252b42;
+}
+
+.selected-agent-header p {
+  margin: 0 0 8px;
+  color: #888;
+  font-size: 14px;
+}
+
+.selected-agent-header strong {
+  color: #2563eb;
+  font-size: 14px;
+}
+
+.selected-agent-bookings {
+  overflow: hidden;
+}
+
+.agent-empty-bookings {
+  text-align: center !important;
+  padding: 30px !important;
+  color: #888;
+}
+
+/* Empty Agents */
+
+.all-agents-empty {
+  grid-column: 1 / -1;
+  background: white;
+  border-radius: 10px;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.all-agents-empty span {
+  font-size: 45px;
+}
+
+.all-agents-empty h3 {
+  color: #252b42;
+}
+
+.all-agents-empty p {
+  color: #888;
+}
+
+/* Responsive All Agents */
+
+@media (max-width: 1100px) {
+  .all-agents-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .all-agents-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .all-agents-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .selected-agent-header {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+}
+
+/* ==============================
+   AGENT NOTIFICATIONS
+============================== */
+
+.agent-notification-wrapper {
+  position: relative;
+}
+
+.agent-notification-button {
+  position: relative;
+  border: none;
+  background: #f1f5f9;
+  font-size: 21px;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.agent-notification-button:hover {
+  background: #e2e8f0;
+}
+
+.agent-notification-count {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background: #ef4444;
+  color: white;
+  font-size: 11px;
+  font-weight: bold;
+  min-width: 19px;
+  height: 19px;
+  padding: 0 4px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.agent-notification-panel {
+  position: absolute;
+  top: 52px;
+  right: 0;
+  width: 340px;
+  max-height: 430px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  overflow: hidden;
+  color: #253047;
+}
+
+.agent-notification-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.agent-notification-header h3 {
+  margin: 0;
+}
+
+.agent-notification-header p {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: #64748b;
+}
+
+.agent-notification-header button {
+  border: none;
+  background: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.agent-notification-actions {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 15px;
+}
+
+.agent-notification-actions button,
+.agent-notification-item-actions button {
+  border: none;
+  background: #eff6ff;
+  color: #2563eb;
+  padding: 6px 9px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.agent-notification-actions button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.agent-notification-list {
+  max-height: 290px;
+  overflow-y: auto;
+}
+
+.agent-notification-item {
+  padding: 13px 15px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.agent-notification-item.unread {
+  background: #eff6ff;
+}
+
+.agent-notification-item.read {
+  background: white;
+}
+
+.agent-notification-item-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.agent-notification-item strong {
+  font-size: 14px;
+}
+
+.agent-notification-item p {
+  margin: 6px 0;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.agent-notification-item small {
+  display: block;
+  color: #64748b;
+  font-size: 11px;
+  margin-bottom: 8px;
+}
+
+.agent-notification-item-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.agent-notification-item-actions .agent-notification-delete {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.agent-unread-dot {
+  width: 9px;
+  height: 9px;
+  background: #2563eb;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.agent-no-notifications {
+  text-align: center;
+  padding: 25px 10px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+@media (max-width: 480px) {
+  .agent-notification-panel {
+    position: fixed;
+    top: 75px;
+    right: 10px;
+    left: 10px;
+    width: auto;
+  }
+}

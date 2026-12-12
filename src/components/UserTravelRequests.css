@@ -1,0 +1,130 @@
+.user-travel-requests {
+  padding: 25px;
+  width: 100%;
+}
+
+.user-request-header h2 {
+  font-size: 26px;
+  color: #1e293b;
+  margin-bottom: 8px;
+}
+
+.user-request-header p {
+  color: #64748b;
+  margin-bottom: 25px;
+}
+
+.user-request-form-section,
+.user-request-table-section {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.user-request-form-section h3,
+.user-request-table-section h3 {
+  color: #1e293b;
+  margin-bottom: 22px;
+}
+
+.user-request-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.user-request-form-grid label {
+  display: block;
+  margin-bottom: 8px;
+  color: #475569;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.user-request-form-grid input,
+.user-request-form-grid select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+  background: white;
+}
+
+.user-request-form-grid input:focus,
+.user-request-form-grid select:focus {
+  border-color: #2563eb;
+}
+
+.user-request-submit {
+  margin-top: 22px;
+  padding: 12px 22px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.user-request-submit:hover {
+  background: #1d4ed8;
+}
+
+.user-request-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.user-request-table-wrapper table {
+  width: 100%;
+  min-width: 700px;
+  border-collapse: collapse;
+}
+
+.user-request-table-wrapper th,
+.user-request-table-wrapper td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.user-request-table-wrapper th {
+  background: #f8fafc;
+  color: #475569;
+}
+
+.user-request-status {
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.user-request-status.pending {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.user-request-status.accepted {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.user-request-status.rejected {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+@media (max-width: 768px) {
+  .user-travel-requests {
+    padding: 15px;
+  }
+
+  .user-request-form-grid {
+    grid-template-columns: 1fr;
+  }
+}

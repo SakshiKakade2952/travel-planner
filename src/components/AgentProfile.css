@@ -1,0 +1,200 @@
+.agent-profile {
+  width: 100%;
+}
+
+.agent-profile-header {
+  margin-bottom: 25px;
+}
+
+.agent-profile-header h2 {
+  font-size: 26px;
+  color: #222;
+  margin-bottom: 8px;
+}
+
+.agent-profile-header p {
+  color: #777;
+}
+
+.agent-profile-container {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 25px;
+  align-items: start;
+}
+
+.agent-profile-card {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.agent-profile-avatar {
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 15px;
+  border-radius: 50%;
+  background: #2563eb;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+  font-weight: bold;
+}
+
+.agent-profile-card h3 {
+  color: #222;
+  margin-bottom: 8px;
+}
+
+.agent-profile-card p {
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.agent-profile-card span {
+  display: inline-block;
+  background: #eff6ff;
+  color: #2563eb;
+  padding: 7px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.agent-profile-form-container {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.agent-profile-form-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.agent-profile-form-header h3 {
+  color: #222;
+}
+
+.agent-edit-button,
+.agent-save-button,
+.agent-cancel-button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.agent-edit-button,
+.agent-save-button {
+  background: #2563eb;
+  color: white;
+}
+
+.agent-cancel-button {
+  background: #e5e7eb;
+  color: #333;
+}
+
+.agent-profile-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.agent-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.agent-form-group label {
+  color: #444;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.agent-form-group input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+}
+
+.agent-form-group input:disabled {
+  background: #f5f6f8;
+  color: #666;
+  cursor: not-allowed;
+}
+
+.agent-form-group input:focus {
+  border-color: #2563eb;
+}
+
+.agent-profile-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+@media (max-width: 900px) {
+  .agent-profile-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .agent-profile-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .agent-profile-form-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+
+/* Change Password Section */
+
+.agent-password-section {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.agent-password-section h3 {
+  color: #1e293b;
+  margin-bottom: 8px;
+}
+
+.agent-password-section p {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.agent-change-password-button {
+  background: #2563eb;
+  color: white;
+  padding: 11px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.agent-change-password-button:hover {
+  background: #1d4ed8;
+}
